@@ -1,0 +1,13 @@
+/* styles.css */
+:root {
+  --primary-bg: #F7E1D7;    /* Champagne Highlight */
+  --accent-light: #D4A391;  /* Classic Rose Gold */
+  --accent-medium: #A67663; /* Copper Shadow */
+  --text-main: #704883C;    /* Burnished Bronze */
+}
+
+body {
+  background-color: var(--primary-bg);
+  color: var(--text-main);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
